@@ -144,7 +144,7 @@
         "library"
       ],
       "path": "plugins/context7",
-      "version": "4.9.3",
+      "version": "4.9.4",
       "package": "@upstash/context7-mcp"
     },
     {
@@ -339,7 +339,7 @@
       ],
       "license": "MIT",
       "path": "plugins/shadcn",
-      "version": "4.24.0",
+      "version": "4.24.1",
       "package": "shadcn"
     },
     {
@@ -840,7 +840,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/drawio",
-      "version": "1.13.1",
+      "version": "1.13.2",
       "package": "@drawio/mcp"
     },
     {
