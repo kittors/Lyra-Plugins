@@ -144,7 +144,7 @@
         "library"
       ],
       "path": "plugins/context7",
-      "version": "4.9.5",
+      "version": "4.9.6",
       "package": "@upstash/context7-mcp"
     },
     {
@@ -1571,7 +1571,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "0.4.1"
+      "version": "0.5.0"
     },
     {
       "id": "context-engineering",
