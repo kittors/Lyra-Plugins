@@ -144,7 +144,7 @@
         "library"
       ],
       "path": "plugins/context7",
-      "version": "4.9.6",
+      "version": "4.9.7",
       "package": "@upstash/context7-mcp"
     },
     {
@@ -1083,7 +1083,7 @@
       ],
       "license": "MIT",
       "path": "plugins/kubernetes",
-      "version": "4.2.4",
+      "version": "4.2.5",
       "package": "mcp-server-kubernetes",
       "needs": [
         {
