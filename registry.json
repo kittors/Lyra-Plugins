@@ -144,7 +144,7 @@
         "library"
       ],
       "path": "plugins/context7",
-      "version": "4.9.7",
+      "version": "4.9.8",
       "package": "@upstash/context7-mcp"
     },
     {
@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.3.9",
+      "version": "2.3.10",
       "package": "excel-mcp-server"
     },
     {
