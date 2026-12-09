@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.3.10",
+      "version": "2.4.0",
       "package": "excel-mcp-server"
     },
     {
@@ -1014,7 +1014,7 @@
       ],
       "license": "MIT",
       "path": "plugins/atlassian",
-      "version": "0.24.8",
+      "version": "0.24.9",
       "package": "mcp-atlassian",
       "needs": [
         {
@@ -1616,7 +1616,7 @@
         "marketing"
       ],
       "license": "MIT",
-      "version": "2.14.47"
+      "version": "2.14.53"
     },
     {
       "id": "anthropic-data",
