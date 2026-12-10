@@ -1,7 +1,7 @@
 {
   "$comment": "由 scripts/sync.mjs 从 sources.json 生成，不要手改。",
   "name": "Lyra Plugins",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "plugins": [
     {
       "id": "agent-browser-cli",
@@ -73,7 +73,7 @@
         "performance"
       ],
       "path": "plugins/chrome-devtools",
-      "version": "1.15.0",
+      "version": "1.16.0",
       "package": "chrome-devtools-mcp"
     },
     {
@@ -685,7 +685,7 @@
       ],
       "license": "MIT",
       "path": "plugins/dbhub",
-      "version": "2.1.0",
+      "version": "2.1.1",
       "package": "@bytebase/dbhub",
       "needs": [
         {
@@ -745,7 +745,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/mongodb",
-      "version": "3.4.0",
+      "version": "3.5.0",
       "package": "mongodb-mcp-server",
       "needs": [
         {
@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.4.0",
+      "version": "2.5.0",
       "package": "excel-mcp-server"
     },
     {
@@ -1014,7 +1014,7 @@
       ],
       "license": "MIT",
       "path": "plugins/atlassian",
-      "version": "0.24.9",
+      "version": "0.24.10",
       "package": "mcp-atlassian",
       "needs": [
         {
@@ -1116,7 +1116,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/grafana",
-      "version": "2.2.0",
+      "version": "2.7.0",
       "package": "mcp-grafana",
       "needs": [
         {
@@ -1239,7 +1239,7 @@
       ],
       "license": "MIT",
       "path": "plugins/zotero",
-      "version": "0.17.5",
+      "version": "0.18.0",
       "package": "zotero-mcp-server"
     },
     {
@@ -1550,7 +1550,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.30.0"
+      "version": "3.31.0"
     },
     {
       "id": "i-have-adhd",
@@ -1790,7 +1790,7 @@
         "内容创作"
       ],
       "license": "MIT",
-      "version": "1.3.1"
+      "version": "1.4.3"
     },
     {
       "id": "anthropic-skills",
