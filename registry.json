@@ -24,7 +24,7 @@
         "automation"
       ],
       "path": "plugins/agent-browser-cli",
-      "version": "0.3.7",
+      "version": "0.3.8",
       "package": "@sleepinsummer/agent-browser-cli"
     },
     {
@@ -144,7 +144,7 @@
         "library"
       ],
       "path": "plugins/context7",
-      "version": "4.9.8",
+      "version": "4.9.9",
       "package": "@upstash/context7-mcp"
     },
     {
@@ -685,7 +685,7 @@
       ],
       "license": "MIT",
       "path": "plugins/dbhub",
-      "version": "2.1.1",
+      "version": "2.2.0",
       "package": "@bytebase/dbhub",
       "needs": [
         {
@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.5.0",
+      "version": "2.5.1",
       "package": "excel-mcp-server"
     },
     {
@@ -914,7 +914,7 @@
       ],
       "license": "MIT",
       "path": "plugins/notion",
-      "version": "2.6.1",
+      "version": "2.6.2",
       "package": "@notionhq/notion-mcp-server",
       "needs": [
         {
@@ -1239,7 +1239,7 @@
       ],
       "license": "MIT",
       "path": "plugins/zotero",
-      "version": "0.18.0",
+      "version": "0.18.1",
       "package": "zotero-mcp-server"
     },
     {

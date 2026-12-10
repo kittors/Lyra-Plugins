@@ -23,7 +23,7 @@ description: 控制你自己那个 Chrome：开标签页、点按钮、读页面
 npm i -g @sleepinsummer/agent-browser-cli
 ```
 
-当前上游版本 0.3.7。详细用法见 <https://github.com/sleepinginsummer/agent-browser-cli>。
+当前上游版本 0.3.8。详细用法见 <https://github.com/sleepinginsummer/agent-browser-cli>。
 
 ## 用法
 
