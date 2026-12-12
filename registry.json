@@ -1,7 +1,7 @@
 {
   "$comment": "由 scripts/sync.mjs 从 sources.json 生成，不要手改。",
   "name": "Lyra Plugins",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "plugins": [
     {
       "id": "agent-browser-cli",
@@ -97,7 +97,7 @@
         "terminal"
       ],
       "path": "plugins/desktop-commander",
-      "version": "0.3.5",
+      "version": "0.3.6",
       "package": "@wonderwhy-er/desktop-commander"
     },
     {
@@ -168,7 +168,7 @@
         "workflow"
       ],
       "path": "skills",
-      "version": "3.43.0"
+      "version": "3.44.0"
     },
     {
       "id": "sequential-thinking",
@@ -1262,7 +1262,7 @@
         "workflow"
       ],
       "license": "MIT",
-      "version": "7.0.2"
+      "version": "7.1.0"
     },
     {
       "id": "compound-engineering",
@@ -1374,7 +1374,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "agent-skills-5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      "version": "agent-skills-18e8440f8e9eebe072fe1617bf19af957e942a97"
     },
     {
       "id": "cloudflare",
