@@ -1,7 +1,7 @@
 {
 	"$comment": "由 scripts/sync-skills.mjs 生成，改 skills-sources.json 而不是这里。",
 	"name": "Lyra Skills",
-	"updatedAt": "2026-12-14",
+	"updatedAt": "2026-12-15",
 	"collections": [
 		{
 			"id": "anthropic-skills",
@@ -164,11 +164,6 @@
 			"brandColor": "#059669",
 			"skills": [
 				"agent-browser",
-				"agent-desktop",
-				"agent-desktop-ffi",
-				"agent-desktop-linux",
-				"agent-desktop-macos",
-				"agent-desktop-windows",
 				"ax",
 				"better-icons",
 				"deep-research",
@@ -179,7 +174,6 @@
 				"find-skills",
 				"get-api-docs",
 				"grilling",
-				"jev-desktop",
 				"karpathy-guidelines",
 				"kimi-webbridge",
 				"planning-with-files",
