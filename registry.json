@@ -1,7 +1,7 @@
 {
   "$comment": "由 scripts/sync.mjs 从 sources.json 生成，不要手改。",
   "name": "Lyra Plugins",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "plugins": [
     {
       "id": "agent-browser-cli",
@@ -144,7 +144,7 @@
         "library"
       ],
       "path": "plugins/context7",
-      "version": "4.9.9",
+      "version": "4.9.11",
       "package": "@upstash/context7-mcp"
     },
     {
@@ -745,7 +745,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/mongodb",
-      "version": "3.5.0",
+      "version": "3.6.0",
       "package": "mongodb-mcp-server",
       "needs": [
         {
@@ -1285,7 +1285,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.40.0"
+      "version": "3.41.0"
     },
     {
       "id": "addy-agent-skills",
@@ -1550,7 +1550,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.32.1"
+      "version": "3.33.0"
     },
     {
       "id": "i-have-adhd",
