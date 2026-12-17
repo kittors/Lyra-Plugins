@@ -1,6 +1,6 @@
 {
   "name": "figma",
-  "version": "0.13.2",
+  "version": "0.13.3",
   "description": "把 Figma 设计稿的布局、样式和图片交给 agent，照着稿子写界面。",
   "author": {
     "name": "Framelink"
