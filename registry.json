@@ -73,7 +73,7 @@
         "performance"
       ],
       "path": "plugins/chrome-devtools",
-      "version": "1.16.0",
+      "version": "1.17.0",
       "package": "chrome-devtools-mcp"
     },
     {
