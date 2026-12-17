@@ -144,7 +144,7 @@
         "library"
       ],
       "path": "plugins/context7",
-      "version": "4.9.13",
+      "version": "4.9.14",
       "package": "@upstash/context7-mcp"
     },
     {
