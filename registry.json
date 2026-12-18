@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.5.4",
+      "version": "2.5.5",
       "package": "excel-mcp-server"
     },
     {
@@ -914,7 +914,7 @@
       ],
       "license": "MIT",
       "path": "plugins/notion",
-      "version": "2.6.2",
+      "version": "2.7.0",
       "package": "@notionhq/notion-mcp-server",
       "needs": [
         {
