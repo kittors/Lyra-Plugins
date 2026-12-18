@@ -97,7 +97,7 @@
         "terminal"
       ],
       "path": "plugins/desktop-commander",
-      "version": "0.3.6",
+      "version": "0.3.7",
       "package": "@wonderwhy-er/desktop-commander"
     },
     {
@@ -144,7 +144,7 @@
         "library"
       ],
       "path": "plugins/context7",
-      "version": "4.9.14",
+      "version": "4.9.15",
       "package": "@upstash/context7-mcp"
     },
     {
@@ -685,7 +685,7 @@
       ],
       "license": "MIT",
       "path": "plugins/dbhub",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "package": "@bytebase/dbhub",
       "needs": [
         {
@@ -840,7 +840,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/drawio",
-      "version": "1.14.0",
+      "version": "1.15.0",
       "package": "@drawio/mcp"
     },
     {
@@ -1116,7 +1116,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/grafana",
-      "version": "2.7.0",
+      "version": "2.10.0",
       "package": "mcp-grafana",
       "needs": [
         {
