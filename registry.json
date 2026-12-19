@@ -840,7 +840,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/drawio",
-      "version": "1.15.0",
+      "version": "1.15.1",
       "package": "@drawio/mcp"
     },
     {
@@ -1307,7 +1307,7 @@
         "workflow"
       ],
       "license": "MIT",
-      "version": "0.6.19"
+      "version": "0.6.20"
     },
     {
       "id": "mattpocock-skills",
