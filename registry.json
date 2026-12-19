@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.5.5",
+      "version": "2.5.6",
       "package": "excel-mcp-server"
     },
     {
@@ -1550,7 +1550,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.34.1"
+      "version": "3.34.2"
     },
     {
       "id": "i-have-adhd",
