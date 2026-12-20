@@ -840,7 +840,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/drawio",
-      "version": "1.15.1",
+      "version": "1.15.2",
       "package": "@drawio/mcp"
     },
     {
