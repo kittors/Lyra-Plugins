@@ -685,7 +685,7 @@
       ],
       "license": "MIT",
       "path": "plugins/dbhub",
-      "version": "2.3.0",
+      "version": "2.4.0",
       "package": "@bytebase/dbhub",
       "needs": [
         {
@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.5.7",
+      "version": "2.5.8",
       "package": "excel-mcp-server"
     },
     {
@@ -1550,7 +1550,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.34.2"
+      "version": "3.35.0"
     },
     {
       "id": "i-have-adhd",
