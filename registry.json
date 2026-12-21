@@ -97,7 +97,7 @@
         "terminal"
       ],
       "path": "plugins/desktop-commander",
-      "version": "0.3.7",
+      "version": "0.3.9",
       "package": "@wonderwhy-er/desktop-commander"
     },
     {
@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.5.6",
+      "version": "2.5.7",
       "package": "excel-mcp-server"
     },
     {
