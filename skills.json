@@ -166,12 +166,10 @@
 				"agent-browser",
 				"ax",
 				"better-icons",
-				"deep-research",
 				"diagnosing-bugs",
 				"domain-modeling",
 				"exa-search",
 				"find-docs",
-				"find-skills",
 				"get-api-docs",
 				"grilling",
 				"karpathy-guidelines",
@@ -181,7 +179,6 @@
 				"reverse-engineer-anything",
 				"security-audit",
 				"tdd",
-				"teach",
 				"unslop"
 			]
 		}
