@@ -416,7 +416,7 @@
       ],
       "license": "MIT",
       "path": "plugins/duckduckgo",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "package": "duckduckgo-mcp-server",
       "needs": [
         {
@@ -840,7 +840,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/drawio",
-      "version": "1.15.2",
+      "version": "1.15.3",
       "package": "@drawio/mcp"
     },
     {
@@ -1014,7 +1014,7 @@
       ],
       "license": "MIT",
       "path": "plugins/atlassian",
-      "version": "0.24.10",
+      "version": "0.24.11",
       "package": "mcp-atlassian",
       "needs": [
         {
