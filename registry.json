@@ -685,7 +685,7 @@
       ],
       "license": "MIT",
       "path": "plugins/dbhub",
-      "version": "2.4.0",
+      "version": "2.4.1",
       "package": "@bytebase/dbhub",
       "needs": [
         {
@@ -1285,7 +1285,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.41.0"
+      "version": "3.42.0"
     },
     {
       "id": "addy-agent-skills",
