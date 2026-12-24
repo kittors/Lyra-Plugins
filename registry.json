@@ -685,7 +685,7 @@
       ],
       "license": "MIT",
       "path": "plugins/dbhub",
-      "version": "2.4.1",
+      "version": "2.6.0",
       "package": "@bytebase/dbhub",
       "needs": [
         {
