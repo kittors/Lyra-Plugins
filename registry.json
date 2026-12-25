@@ -144,7 +144,7 @@
         "library"
       ],
       "path": "plugins/context7",
-      "version": "4.9.19",
+      "version": "4.9.20",
       "package": "@upstash/context7-mcp"
     },
     {
@@ -685,7 +685,7 @@
       ],
       "license": "MIT",
       "path": "plugins/dbhub",
-      "version": "2.6.0",
+      "version": "2.7.0",
       "package": "@bytebase/dbhub",
       "needs": [
         {
