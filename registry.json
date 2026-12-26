@@ -1,7 +1,7 @@
 {
   "$comment": "由 scripts/sync.mjs 从 sources.json 生成，不要手改。",
   "name": "Lyra Plugins",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "plugins": [
     {
       "id": "agent-browser-cli",
@@ -168,7 +168,7 @@
         "workflow"
       ],
       "path": "skills",
-      "version": "3.44.0"
+      "version": "3.45.0"
     },
     {
       "id": "sequential-thinking",
@@ -1183,7 +1183,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/arxiv",
-      "version": "0.8.2",
+      "version": "0.8.3",
       "package": "arxiv-mcp-server"
     },
     {
