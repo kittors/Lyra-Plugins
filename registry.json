@@ -1,7 +1,7 @@
 {
   "$comment": "由 scripts/sync.mjs 从 sources.json 生成，不要手改。",
   "name": "Lyra Plugins",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2026-12-27",
   "plugins": [
     {
       "id": "agent-browser-cli",
@@ -1014,7 +1014,7 @@
       ],
       "license": "MIT",
       "path": "plugins/atlassian",
-      "version": "0.24.11",
+      "version": "0.25.0",
       "package": "mcp-atlassian",
       "needs": [
         {
@@ -1550,7 +1550,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.35.0"
+      "version": "3.36.0"
     },
     {
       "id": "i-have-adhd",
