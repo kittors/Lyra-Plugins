@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.6.1",
+      "version": "2.6.2",
       "package": "excel-mcp-server"
     },
     {
@@ -1014,7 +1014,7 @@
       ],
       "license": "MIT",
       "path": "plugins/atlassian",
-      "version": "0.25.0",
+      "version": "0.25.1",
       "package": "mcp-atlassian",
       "needs": [
         {
@@ -1550,7 +1550,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.36.0"
+      "version": "3.36.1"
     },
     {
       "id": "i-have-adhd",
