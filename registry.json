@@ -315,7 +315,7 @@
       ],
       "license": "MIT",
       "path": "plugins/repomix",
-      "version": "1.19.0",
+      "version": "1.20.0",
       "package": "repomix"
     },
     {
@@ -1183,7 +1183,7 @@
       ],
       "license": "Apache-2.0",
       "path": "plugins/arxiv",
-      "version": "0.8.3",
+      "version": "0.8.4",
       "package": "arxiv-mcp-server"
     },
     {
