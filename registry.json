@@ -1482,7 +1482,8 @@
         "motion"
       ],
       "license": "MIT",
-      "path": "skills"
+      "path": "skills",
+      "version": "2.1.0"
     },
     {
       "id": "ui-ux-pro-max",
