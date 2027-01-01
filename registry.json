@@ -120,7 +120,7 @@
         "fs"
       ],
       "path": "plugins/filesystem",
-      "version": "2.6.0",
+      "version": "3.0.0",
       "package": "@modelcontextprotocol/server-filesystem"
     },
     {
@@ -213,7 +213,7 @@
         "knowledge graph"
       ],
       "path": "plugins/memory",
-      "version": "2.2.4",
+      "version": "2.2.5",
       "package": "@modelcontextprotocol/server-memory"
     },
     {
@@ -291,7 +291,7 @@
       ],
       "license": "MIT",
       "path": "plugins/git",
-      "version": "2026.12.25",
+      "version": "2027.1.1",
       "package": "mcp-server-git"
     },
     {
@@ -339,7 +339,7 @@
       ],
       "license": "MIT",
       "path": "plugins/shadcn",
-      "version": "4.24.1",
+      "version": "4.24.2",
       "package": "shadcn"
     },
     {
@@ -392,7 +392,7 @@
       ],
       "license": "MIT",
       "path": "plugins/fetch",
-      "version": "2026.12.25",
+      "version": "2027.1.1",
       "package": "mcp-server-fetch"
     },
     {
@@ -889,7 +889,7 @@
       ],
       "license": "MIT",
       "path": "plugins/excel",
-      "version": "2.6.6",
+      "version": "2.6.7",
       "package": "excel-mcp-server"
     },
     {
@@ -1285,7 +1285,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.43.0"
+      "version": "3.44.0"
     },
     {
       "id": "addy-agent-skills",
