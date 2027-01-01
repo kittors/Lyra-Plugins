@@ -24,7 +24,7 @@
         "automation"
       ],
       "path": "plugins/agent-browser-cli",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "package": "@sleepinsummer/agent-browser-cli"
     },
     {

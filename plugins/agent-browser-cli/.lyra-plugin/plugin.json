@@ -1,6 +1,6 @@
 {
   "name": "agent-browser-cli",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "控制你自己那个 Chrome：开标签页、点按钮、读页面、跑 JS。登录态和 Cookie 都还在。",
   "author": {
     "name": "sleepinginsummer"
