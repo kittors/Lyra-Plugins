@@ -1083,7 +1083,7 @@
       ],
       "license": "MIT",
       "path": "plugins/kubernetes",
-      "version": "4.2.5",
+      "version": "4.2.6",
       "package": "mcp-server-kubernetes",
       "needs": [
         {
@@ -1285,7 +1285,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.44.0"
+      "version": "3.44.1"
     },
     {
       "id": "addy-agent-skills",
@@ -1551,7 +1551,7 @@
       ],
       "license": "MIT",
       "path": "skills",
-      "version": "3.37.4"
+      "version": "3.37.5"
     },
     {
       "id": "i-have-adhd",
